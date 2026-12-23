@@ -1,12 +1,12 @@
-# <Project name>
+# Yasin OS
 
-<One line: what this project does.>
+An operating system simulation with a desktop, written in the Yasin language. It prints drawing orders that a screen paints.
 
 ## Commands
-- Setup: `mise install`
-- Check everything (run before saying done): `mise run check`
-- Tests: `mise run test`  ·  Single test: `<fill in>`
-- Lint/format: `mise run lint`
+- Check everything (run before saying done): `mise run check` (uses `yasin` from `$YASIN` or PATH, or builds it into `.yasin/`)
 
 ## Gotchas
-<!-- Things an agent would get wrong from reading the code. Add one each time you correct Claude twice. -->
+- A procedure (`إذا قيل`) is one sentence: no loops or conditions inside. Conditions go in definitions, loops in `نظام.يس`.
+- Each file must name every file whose definitions it uses; names are unique across the whole program.
+- Keep the area x 578–838, y 103–353 free: the stream shows an advert there.
+- Every change to the drawing orders must be made in `tests/check.py` and in azzam-stream's `retro/js/graphics.js`.
