@@ -16,6 +16,8 @@ The OS prints drawing orders in Arabic, one after another, and a screen paints t
 | `أوامر.يس` | سطر الأوامر: يفهم الأمر ويرد · command line |
 | `ملفات.يس` | مدير الملفات: قراءة وحذف وإنشاء وحفظ · files |
 | `معالج.يس` | المعالج: يوزع الأدوار على البرامج · round-robin scheduler |
+| `نوافذ.يس` | رسم النوافذ · windows |
+| `مكتب.يس` | سطح المكتب والأيقونات والفأرة وقائمة ابدأ · desktop, icons, mouse, start menu |
 | `نظام.يس` | يبدأ كل شي · starts everything |
 
 ## التشغيل · Run
