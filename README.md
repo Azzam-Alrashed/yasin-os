@@ -13,6 +13,7 @@ The OS prints drawing orders in Arabic, one after another, and a screen paints t
 | `شاشة.يس` | أوامر الرسم: لوّن، دوّر، انقش، وسّط · drawing orders |
 | `إقلاع.يس` | فحص الجهاز والشعار · hardware check and logo |
 | `شعار.يس` | الجمل بحمله، رمز الثبات · the laden camel, for endurance |
+| `أوامر.يس` | سطر الأوامر: يفهم الأمر ويرد · command line |
 | `نظام.يس` | يبدأ كل شي · starts everything |
 
 ## التشغيل · Run
