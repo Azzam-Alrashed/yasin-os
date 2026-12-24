@@ -18,6 +18,7 @@ The OS prints drawing orders in Arabic, one after another, and a screen paints t
 | `معالج.يس` | المعالج: يوزع الأدوار على البرامج · round-robin scheduler |
 | `نوافذ.يس` | رسم النوافذ · windows |
 | `مكتب.يس` | سطح المكتب والأيقونات والفأرة وقائمة ابدأ · desktop, icons, mouse, start menu |
+| `برامج.يس` | المفكرة والحاسبة والساعة والرسام · notepad, calculator, clock, paint |
 | `نظام.يس` | يبدأ كل شي · starts everything |
 
 ## التشغيل · Run
