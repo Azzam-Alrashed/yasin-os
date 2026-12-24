@@ -23,6 +23,8 @@ The OS prints drawing orders in Arabic, one after another, and a screen paints t
 | `حساب.يس` | الدخول بالرقم السري والإعدادات والإطفاء · login, settings, shutdown |
 | `ثعبان.يس` | لعبة الثعبان: يحسب أقرب طريق ويلعب لحاله · a snake that plays by itself |
 | `لعب.يس` | يفتح الثعبان من سطح المكتب · starts the snake |
+| `واجهة.يس` | مكتبة الواجهات: تقول وش تبي، وهي تحسب المكان · UI kit with automatic layout |
+| `تجربة.يس` | شاشتين مبنية بالمكتبة · two screens made with it |
 | `نظام.يس` | يبدأ كل شي · starts everything |
 
 ## التشغيل · Run
@@ -33,5 +35,17 @@ yasin شغّل لعب.يس
 ```
 
 You need the [Yasin compiler](https://github.com/Azzam-Alrashed/Yasin). A run saves `فكرة.txt`, `خلفية.txt`, `معارك.txt` and `ثعابين.txt` in the current folder.
+
+### واجهة · UI kit
+
+Say what is on the screen; the kit works out every place and size.
+
+```
+لتكنِ الأزرارُ قائمةً فيها: كبسةُ «دخول»، كبسةُ «إلغاء».
+لتكنِ البوابةُ قائمةً فيها: لافتةُ «أهلًا وسهلًا»، مدخلةُ «الاسم»، صفيفُ الأزرارِ.
+شيّدْ «الدخول» والبوابةَ.
+```
+
+`لافتة` title · `فقرة` text · `مدخلة` input · `كبسة` button · `صفيف` a row of one to four elements
 
 Check it with `mise run check`.
