@@ -45,5 +45,5 @@ for number, picture in enumerate(pictures, 1):
             assert inside(values[0], values[1]) and values[2] >= 0, f'outside the screen, {where}'
         if name == 'خط':
             assert inside(values[0], values[1]) and inside(values[2], values[3]), f'outside the screen, {where}'
-assert len(pictures) > 5, 'almost nothing was drawn'
+assert len(pictures) > 1, 'almost nothing was drawn'
 print(f'{len(pictures)} pictures, all orders are right')

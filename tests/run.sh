@@ -14,7 +14,7 @@ if [ -z "$yasin" ]; then
 fi
 here=$PWD; place=$(mktemp -d); trap 'rm -rf "$place"' EXIT
 for turn in 1 2 3; do                                     # some programs choose by luck from a counter file
-  for program in نظام لعب; do
+  for program in نظام لعب تجربة; do
     (cd "$place" && "$yasin" شغّل "$here/$program.يس") > "$place/out" || { cat "$place/out"; exit 1; }
     python3 tests/check.py "$place/out"
   done
