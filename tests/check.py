@@ -13,6 +13,9 @@ for number, picture in enumerate(pictures, 1):
         where = f'picture {number}: {order}'
         if name in ('تلاشي', 'لمعة'):
             continue
+        if name == 'مجسم':
+            assert len([int(w) for w in words]) == 4 + 72, f'wrong 3D picture, {where}'
+            continue
         if name in ('شكل', 'مضلع'):
             points = [int(w) for w in words[1:]]
             assert words[0] in COLOURS and len(points) >= 6 and len(points) % 2 == 0 and all(0 <= p <= 882 for p in points), f'wrong shape, {where}'
