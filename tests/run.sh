@@ -13,7 +13,8 @@ if [ -z "$yasin" ]; then
   yasin=$PWD/.yasin/build/yasin
 fi
 here=$PWD; place=$(mktemp -d); trap 'rm -rf "$place"' EXIT
-for turn in 1 2 3; do                                     # some programs choose by luck from a counter file
+for turn in 1 2 damaged; do                                    # some programs choose by luck from a counter file
+  if [ "$turn" = damaged ]; then for file in معارك ثعابين خلفية فكرة; do printf '\377\376' > "$place/$file.txt"; done; fi
   for program in نظام لعب تجربة; do
     (cd "$place" && "$yasin" شغّل "$here/$program.يس") > "$place/out" || { cat "$place/out"; exit 1; }
     python3 tests/check.py "$place/out"
