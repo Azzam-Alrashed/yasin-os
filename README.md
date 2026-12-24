@@ -46,6 +46,6 @@ Say what is on the screen; the kit works out every place and size.
 شيّدْ «الدخول» والبوابةَ.
 ```
 
-`لافتة` title · `فقرة` text · `مدخلة` input · `كبسة` button · `صفيف` a row of one to four elements
+`لافتة` title · `فقرة` text · `مدخلة` input · `كبسة` button · `رمزية` round badge with a letter · `عينة` colour to choose · `بشارة` good news · `تنبيهية` warning · `صفيف` a row of one to four elements
 
 Check it with `mise run check`.
