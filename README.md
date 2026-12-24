@@ -1,8 +1,37 @@
-# agent-starter
+# نظام ياسين · Yasin OS
 
-Starter for agent-ready projects: CLAUDE.md, mise tasks, a Claude Stop hook that runs checks, gitleaks pre-commit, and CI.
+نظام تشغيل بواجهة رسومية، مكتوب كله بـ[لغة ياسين](https://github.com/Azzam-Alrashed/Yasin)، ويُبرمج مباشرة على تيك توك خطوة خطوة.
 
-## Use
-1. `gh repo create my-app --private --template Azzam-Alrashed/agent-starter --clone`
-2. `cd my-app && pre-commit install && mise install`
-3. Fill in CLAUDE.md and the `test`/`lint` tasks in mise.toml.
+An operating system simulation with a graphical desktop, written entirely in [Yasin](https://github.com/Azzam-Alrashed/Yasin), an Arabic programming language. It runs as a normal program and plays by itself; it does not boot a real computer.
+
+## كيف يعمل · How it works
+
+The OS prints drawing orders in Arabic, one after another, and a screen paints them: `مربع ٤٠ ١٠٠ ٥٠٠ ٥٠ أزرق` is a rectangle, `نص …` is text, `صوت نقرة` is a click, `|` ends a picture. The screen used on the stream belongs to [azzam-stream](https://github.com/Azzam-Alrashed/azzam-stream) (not published there yet), so in a terminal you see the orders as text.
+
+| الملف | العمل |
+|---|---|
+| `شاشة.يس` | أوامر الرسم: لوّن، دوّر، انقش، وسّط · drawing orders |
+| `إقلاع.يس` | فحص الجهاز والشعار · hardware check and logo |
+| `شعار.يس` | الجمل بحمله، رمز الثبات · the laden camel, for endurance |
+| `أوامر.يس` | سطر الأوامر: يفهم الأمر ويرد · command line |
+| `ملفات.يس` | مدير الملفات: قراءة وحذف وإنشاء وحفظ · files |
+| `معالج.يس` | المعالج: يوزع الأدوار على البرامج · round-robin scheduler |
+| `نوافذ.يس` | رسم النوافذ · windows |
+| `مكتب.يس` | سطح المكتب والأيقونات والفأرة وقائمة ابدأ · desktop, icons, mouse, start menu |
+| `برامج.يس` | المفكرة والحاسبة والساعة والرسام · notepad, calculator, clock, paint |
+| `دووم.يس` | لعبة دووم داخل نافذة، وكل معركة مختلفة · Doom in a window |
+| `حساب.يس` | الدخول بالرقم السري والإعدادات والإطفاء · login, settings, shutdown |
+| `ثعبان.يس` | لعبة الثعبان: يحسب أقرب طريق ويلعب لحاله · a snake that plays by itself |
+| `لعب.يس` | يفتح الثعبان من سطح المكتب · starts the snake |
+| `نظام.يس` | يبدأ كل شي · starts everything |
+
+## التشغيل · Run
+
+```bash
+yasin شغّل نظام.يس
+yasin شغّل لعب.يس
+```
+
+You need the [Yasin compiler](https://github.com/Azzam-Alrashed/Yasin). A run saves `فكرة.txt`, `خلفية.txt`, `معارك.txt` and `ثعابين.txt` in the current folder.
+
+Check it with `mise run check`.
