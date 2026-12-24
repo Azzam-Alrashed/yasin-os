@@ -20,6 +20,7 @@ The OS prints drawing orders in Arabic, one after another, and a screen paints t
 | `مكتب.يس` | سطح المكتب والأيقونات والفأرة وقائمة ابدأ · desktop, icons, mouse, start menu |
 | `برامج.يس` | المفكرة والحاسبة والساعة والرسام · notepad, calculator, clock, paint |
 | `دووم.يس` | لعبة دووم داخل نافذة، وكل معركة مختلفة · Doom in a window |
+| `حساب.يس` | الدخول بالرقم السري والإعدادات والإطفاء · login, settings, shutdown |
 | `نظام.يس` | يبدأ كل شي · starts everything |
 
 ## التشغيل · Run
