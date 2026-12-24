@@ -21,14 +21,17 @@ The OS prints drawing orders in Arabic, one after another, and a screen paints t
 | `برامج.يس` | المفكرة والحاسبة والساعة والرسام · notepad, calculator, clock, paint |
 | `دووم.يس` | لعبة دووم داخل نافذة، وكل معركة مختلفة · Doom in a window |
 | `حساب.يس` | الدخول بالرقم السري والإعدادات والإطفاء · login, settings, shutdown |
+| `ثعبان.يس` | لعبة الثعبان: يحسب أقرب طريق ويلعب لحاله · a snake that plays by itself |
+| `لعب.يس` | يفتح الثعبان من سطح المكتب · starts the snake |
 | `نظام.يس` | يبدأ كل شي · starts everything |
 
 ## التشغيل · Run
 
 ```bash
 yasin شغّل نظام.يس
+yasin شغّل لعب.يس
 ```
 
-You need the [Yasin compiler](https://github.com/Azzam-Alrashed/Yasin). A run saves `فكرة.txt`, `خلفية.txt` and `معارك.txt` in the current folder.
+You need the [Yasin compiler](https://github.com/Azzam-Alrashed/Yasin). A run saves `فكرة.txt`, `خلفية.txt`, `معارك.txt` and `ثعابين.txt` in the current folder.
 
 Check it with `mise run check`.

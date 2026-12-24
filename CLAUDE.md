@@ -8,5 +8,5 @@ An operating system simulation with a desktop, written in the Yasin language. It
 ## Gotchas
 - A procedure (`إذا قيل`) is one sentence: no loops or conditions inside. Conditions go in definitions, loops in `نظام.يس`.
 - Each file must name every file whose definitions it uses; names are unique across the whole program.
-- Keep the area x 578–838, y 103–353 free: the stream shows an advert there.
+- Keep the area x 578–838, y 103–547 free: the stream shows an advert and a webcam there. `tests/check.py` checks it.
 - Every change to the drawing orders must be made in `tests/check.py` and in azzam-stream's `retro/js/graphics.js`.
