@@ -6,7 +6,7 @@ An operating system simulation with a graphical desktop, written entirely in [Ya
 
 ## كيف يعمل · How it works
 
-The OS prints drawing orders in Arabic, one after another, and a screen paints them: `مربع ٤٠ ١٠٠ ٥٠٠ ٥٠ أزرق` is a rectangle, `نص …` is text, `صوت نقرة` is a click, `|` ends a picture. The screen used on the stream is `retro/js/graphics.js` in [azzam-stream](https://github.com/Azzam-Alrashed/azzam-stream).
+The OS prints drawing orders in Arabic, one after another, and a screen paints them: `مربع ٤٠ ١٠٠ ٥٠٠ ٥٠ أزرق` is a rectangle, `نص …` is text, `صوت نقرة` is a click, `|` ends a picture. The screen used on the stream belongs to [azzam-stream](https://github.com/Azzam-Alrashed/azzam-stream) (not published there yet), so in a terminal you see the orders as text.
 
 | الملف | العمل |
 |---|---|
@@ -28,5 +28,7 @@ The OS prints drawing orders in Arabic, one after another, and a screen paints t
 ```bash
 yasin شغّل نظام.يس
 ```
+
+You need the [Yasin compiler](https://github.com/Azzam-Alrashed/Yasin). A run saves `فكرة.txt`, `خلفية.txt` and `معارك.txt` in the current folder.
 
 Check it with `mise run check`.

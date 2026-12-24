@@ -5,7 +5,11 @@ set -eu
 cd "$(dirname "$0")/.."
 yasin=${YASIN:-$(command -v yasin || true)}
 if [ -z "$yasin" ]; then
-  [ -x .yasin/build/yasin ] || { git clone -q --depth 1 https://github.com/Azzam-Alrashed/Yasin .yasin && make -s -C .yasin build/yasin; }
+  version=8bba76eec04d68c2631c25faf3d1607e16f55125       # the compiler this OS was written with
+  [ -d .yasin/.git ] || git init -q .yasin
+  git -C .yasin fetch -q --depth 1 https://github.com/Azzam-Alrashed/Yasin "$version"
+  git -C .yasin checkout -q "$version"
+  make -s -C .yasin build/yasin
   yasin=$PWD/.yasin/build/yasin
 fi
 here=$PWD; place=$(mktemp -d); trap 'rm -rf "$place"' EXIT
